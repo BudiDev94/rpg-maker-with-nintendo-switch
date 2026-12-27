@@ -62,3 +62,4 @@ Adopt a switch naming convention on day one. Prefix each switch with its map nam
 Rpg Maker and Nintendo Switch are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the trademark holders.
 
 <!-- m:f117d0fdd4 -->
+
